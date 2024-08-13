@@ -1,0 +1,1 @@
+Esse projeto tem como objetivo a modelação de um novo sistema de Home Broker para uma pequena empresa corretora chamada Soy Stocks.
