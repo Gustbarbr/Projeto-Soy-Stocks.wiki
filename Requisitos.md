@@ -12,40 +12,40 @@
 * RF-10: Permitir envio de ordens venda (OV)
 * RF-11: Cancelamento da OV;
 * RF-12: Modificação da OV;
-* RF-13:
-* RF-14:
-* RF-15:
-* RF-16:
-* RF-17:
-* RF-18:
-* RF-19:
-* RF-20:
-* RF-21:
-* RF-22:
-* RF-23:
-* RF-24:
-* RF-25:
-* RF-26:
-* RF-27:
-* RF-28:
-* RF-29:
+* RF-13: Permitir consulta de status da OV;
+* RF-14: Permitir OV por quantidade de ações ou por valor financeiro;
+* RF-15: Consultar histórico de OV;
+* RF-16: Permitir OV a mercado;
+* RF-17: Visualizar OV relacionadas a ação selecionada;
+* RF-18: Permitir envio de OV com gatilho;
+* RF-19: Permitir visualizar carteira de açoes;
+* RF-20: Permitir OC/OV através da tela de carteira do cliente;
+* RF-21: Permitir criação de grupos de ação;
+* RF-22: Permitir compra de ação fracionado/lote automaticamente;
+* RF-23: Permitir Venda de ação fracionado/lote automaticamente;
+* RF-24: Emitir aviso caso cliente esteja negociando no mercado fracionário;
+* RF-25: Visualizar "Extrato"das ações com todas os negócios realizados com ela em um determinado período;
+* RF-26: Cotação da açoes em carteira;
+* RF-27: Exibir maiores altas e maiores baixas;
+* RF-28: Apresentar gráfico intraday e histórico da ação;
+* RF-29: Apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo;
 
 
 **NÃO FUNCIONAIS**
 
-* RNF-01: 
-* RNF-02:
-* RNF-03:
-* RNF-04:
-* RNF-05:
-* RNF-06:
-* RNF-07:
-* RNF-08:
-* RNF-09:
-* RNF-10:
-* RNF-11:
-* RNF-12:
-* RNF-13:
-* RNF-14:
-* RNF-15:
-* RNF-16:
+* RNF-01: Cadastro do usuário;
+* RNF-02: Login no sistema;
+* RNF-03: Bloquear acesso do usuário após n tentativas de acesso sem sucesso;
+* RNF-04: Liberação de cadastro após conferência do documentação;
+* RNF-05: Permitir usuário recuperar senha por e-mail após identificação;
+* RNF-06: Alterar Senha de usuário pelo próprio ou pela área de suporte;
+* RNF-07: Permitir modificação no cadastro;
+* RNF-08: Permitir personalização da visualização de cotações;
+* RNF-09: Incluir botão de "negócio rápido" para ações em carteira;
+* RNF-10: Incluir botão de "negócio rápido" para ações com maior alta ou maior baixa;
+* RNF-11: Desenvolver "sugestões"de compra e venda personalizada;
+* RNF-12: Configurar Alertas de cotação por e-mail ou SMS;
+* RNF-13: Criar "guia do iniciante" para novos usuários; 
+* RNF-14: Simular opção de negócios (compra/venda);
+* RNF-15: Enviar alerta por SMS ou e-mail qdo acesso for bloqueado por excesso de tentativas;
+* RNF-16: Exibir Data/hora do último login; 
