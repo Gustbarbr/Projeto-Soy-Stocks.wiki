@@ -1,2 +1,1 @@
-
-[Requisitos](https://github.com/user-attachments/files/16769726/Projeto.CC6522.2024.S2.-.Plataforma.de.Negociacao.1.docx)
+[Requisitos](https://github.com/user-attachments/files/16769811/Projeto.CC6522.2024.S2.-.Plataforma.de.Negociacao.1.docx)
