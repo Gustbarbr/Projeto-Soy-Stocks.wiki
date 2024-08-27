@@ -27,8 +27,9 @@
 * **RF-25:** Visualizar "Extrato"das ações com todas os negócios realizados com ela em um determinado período;
 * **RF-26:** Cotação da açoes em carteira;
 * **RF-27:** Exibir maiores altas e maiores baixas;
-* **RF-28:** Apresentar gráfico intraday e histórico da ação;
-* **RF-29:** Apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo;
+* **RF-28:** Simular opção de negócios (compra/venda);
+* **RF-29:** Apresentar gráfico intraday e histórico da ação;
+* **RF-30:** Apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo;
 
 
 **NÃO FUNCIONAIS**
@@ -46,6 +47,5 @@
 * **RNF-11:** Desenvolver "sugestões"de compra e venda personalizada;
 * **RNF-12:** Configurar Alertas de cotação por e-mail ou SMS;
 * **RNF-13:** Criar "guia do iniciante" para novos usuários; 
-* **RNF-14:** Simular opção de negócios (compra/venda);
-* **RNF-15:** Enviar alerta por SMS ou e-mail qdo acesso for bloqueado por excesso de tentativas;
-* **RNF-16:** Exibir Data/hora do último login; 
+* **RNF-14:** Enviar alerta por SMS ou e-mail qdo acesso for bloqueado por excesso de tentativas;
+* **RNF-15:** Exibir Data/hora do último login; 
