@@ -1,8 +1,8 @@
 **FUNCIONAIS**
 
-* RF-01: Permitir o envio de ordens de compra (OC);
-* RF-02: Cancelamento da ordem de Compra;
-* RF-03: Modificação da ordem de compra;
+* **RF-01:** Permitir o envio de ordens de compra (OC);
+* **RF-02:** Cancelamento da ordem de Compra;
+* **RF-03:** Modificação da ordem de compra;
 * RF-04: Permitir consulta de status da OC;
 * RF-05: Permitir OC por quantidade de ações ou por valor financeiro;
 * RF-06: Consultar histórico de OC;
