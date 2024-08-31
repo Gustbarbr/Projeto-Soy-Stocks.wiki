@@ -12,4 +12,4 @@
 
 # Diagrama de Casos de Uso
 
-![Diagrama Casos De Usos](https://github.com/user-attachments/assets/c562d22b-b9ce-42d8-8ab2-7892f74ccf21)
+![Diagrama Casos De Usos](https://github.com/user-attachments/assets/cc4cf8e6-0a4a-4cb6-9a64-56448d29631f)
