@@ -10,3 +10,6 @@
 | RF26 | UC-06  |
 | RF28 | UC-07  |
 
+# Diagrama de Casos de Uso
+
+![Diagrama Casos De Usos](https://github.com/user-attachments/assets/c562d22b-b9ce-42d8-8ab2-7892f74ccf21)
