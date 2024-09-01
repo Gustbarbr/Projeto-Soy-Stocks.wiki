@@ -1,4 +1,4 @@
-# Tabela de Rastreabilidade de Requisitos e os Casos de Uso
+# Tabela de Rastreabilidade de Requisitos vs Casos de Uso
 
 | Requisitos Funcionais  | Casos de Uso |
 | ------------- | ------------- |
