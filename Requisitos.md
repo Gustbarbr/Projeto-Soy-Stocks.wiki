@@ -1,4 +1,4 @@
-**FUNCIONAIS**
+# **REQUISITOS FUNCIONAIS**
 
 * **RF-01:** Permitir o envio de ordens de compra (OC);
 * **RF-02:** Cancelamento da ordem de Compra;
@@ -32,7 +32,7 @@
 * **RF-30:** Apresentar: valor atual, abertura, fechamento anterior, máximo, mínimo;
 
 
-**NÃO FUNCIONAIS**
+# **REQUISITOS NÃO FUNCIONAIS**
 
 * **RNF-01:** Cadastro do usuário;
 * **RNF-02:** Login no sistema;
