@@ -1,3 +1,5 @@
 # Diagrama de Classes
 
-![Diagrama de classes](https://github.com/user-attachments/assets/cc29063f-9e43-4620-b265-7bebc09e7e31)
+## ola
+![image](https://github.com/user-attachments/assets/eea1eebb-80a8-4555-838c-45be4c9d5b36)
+
