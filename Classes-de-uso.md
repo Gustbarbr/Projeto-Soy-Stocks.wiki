@@ -1,4 +1,3 @@
 # Diagrama de Classes
 
-
-![Diagrama_de_classes](https://github.com/user-attachments/assets/66cef149-6026-430f-b4e0-382eb03eaf28)
+![Diagrama de classes](https://github.com/user-attachments/assets/cc29063f-9e43-4620-b265-7bebc09e7e31)
