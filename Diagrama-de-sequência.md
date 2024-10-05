@@ -3,8 +3,8 @@
 
 ## **Aviso Importante** 
 
-Pelo tamanho do diagrama, recomendamos que baixe a imagem para melhor visualização, ou abra a imagem em uma nova guia. As duas opções indicadas possibilitam dar zoom na imagem do diagrama abaixo, pois infelizmente o GitHub não possui essa funcionalidade. 
+Pelo tamanho do diagrama, recomendamos que baixe a imagem para melhor visualização, ou abra a imagem em uma nova guia. As duas opções indicadas possibilitam dar zoom na imagem do diagrama acima, pois infelizmente o GitHub não possui essa funcionalidade. 
 
-Para poder baixar a imagem do diagrama, clique com o botão direito do mouse na imagem abaixo e escolha a opção "salvar imagem como...". Logo após esse passo, escolha o diretório onde deseja baixar a imagem no seu computador e clique em "Salvar", e assim, abra a imagem JPEG baixado em um aplicativo de visualização de imagens, possibilitando dar zoom na imagem do diagrama pressionando o seguinte conjunto de teclas: "Ctrl" + "Scroll do mouse p/ cima ou p/ baixo".
+Para poder baixar a imagem do diagrama, clique com o botão direito do mouse na imagem acima e escolha a opção "salvar imagem como...". Logo após esse passo, escolha o diretório onde deseja baixar a imagem no seu computador e clique em "Salvar", e assim, abra a imagem JPEG baixado em um aplicativo de visualização de imagens, possibilitando dar zoom na imagem do diagrama pressionando o seguinte conjunto de teclas: "Ctrl" + "Scroll do mouse p/ cima ou p/ baixo".
 
-Caso queira visualizar a imagem em uma nova guia, basta clicar com o botão direito do mouse em cima da imagem novamente, porém dessa vez, escolha a opção "abrir a imagem em uma nova guia", e assim abrirá a imagem na nova guia do seu navegador, possibilitando dar zoom na imagem do diagrama pressionando o mesmo conjunto de teclas já informado.
+Caso queira visualizar a imagem em uma nova guia, basta clicar com o botão direito do mouse em cima da imagem acima novamente, porém dessa vez, escolha a opção "abrir a imagem em uma nova guia", e assim abrirá a imagem na nova guia do seu navegador, possibilitando dar zoom na imagem do diagrama pressionando o mesmo conjunto de teclas já informado.
