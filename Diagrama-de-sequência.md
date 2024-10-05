@@ -1,6 +1,4 @@
-# Diagrama de Sequência
-
-## **AVISO:** 
+**AVISO:** 
 
 Pelo tamanho do diagrama, recomendamos que baixe a imagem para melhor visualização, ou abra a imagem em uma nova guia. As duas opções indicadas possibilitam dar zoom na imagem do diagrama abaixo, pois infelizmente o GitHub não possui essa funcionalidade. 
 
