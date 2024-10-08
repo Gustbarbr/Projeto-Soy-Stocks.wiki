@@ -1,7 +1,4 @@
-# Projeto-Soy-Stocks
-Projeto de Modelagem de Software Orientado a Objeto
-# DIAGRAMAS:
-
+# Diagramas
 ## Diagrama de acesso:
 ![diagrama_acesso3](https://github.com/user-attachments/assets/2ddb0b57-c8da-4f97-a2a3-531d183b07ed)
 
